@@ -1,4 +1,4 @@
-FROM composer:2.11.3 AS builder
+FROM composer:2.11.4 AS builder
 
 WORKDIR /usr/src/myapp
 
